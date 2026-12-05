@@ -2,7 +2,7 @@
 
 A sleek, minimalist web interface for an AI assistant built for smart search, fast answers, and code generation.
 
-🌐 **Live Demo:** [foude.netlify.app](https://netlify.app)
+🌐 **Live Demo:** [foude.netlify.app](https://foude.netlify.app)
 
 ---
 
@@ -27,7 +27,7 @@ A sleek, minimalist web interface for an AI assistant built for smart search, fa
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/FeaturedVX/Foude
    cd YOUR_REPO_NAME
    ```
 
